@@ -55,7 +55,7 @@ export default function WelcomePage() {
             exit={{ color: "#1d293d" }}
             onHoverStart={() => hoverTextHandler(true)}
             onHoverEnd={() => hoverTextHandler(false)}
-            className="heading text-9xl font-extrabold font-open hover:cursor-default"
+            className="heading text-3xl sm:text-9xl font-extrabold font-open hover:cursor-default"
           >
             {welcomeText.split("").map((char, idx) => (
               <motion.span
