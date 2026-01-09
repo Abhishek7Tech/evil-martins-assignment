@@ -51,6 +51,7 @@ export default function Home() {
                 type="email"
                 id="email"
                 name="email"
+                required
                 className="h-10 m-0 bg-white w-full text-black font-open text-sm px-2 rounded-md border-none outline-none focus:ring-3 focus:ring-blue-500"
               />
               <div className="absolute h-1 -bottom-0.5 w-full group-hover:shadow-3xl group-hover:bg-linear-to-r group-hover:from-transparent group-hover:via-blue-400 group-hover:to-transparent"></div>
