@@ -2,6 +2,12 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+Create a .env file in the root:
+```bash
+PASSWORD=ef92b778bafe771e89245b89ecbc08a44a4e166c06659911881f383d4473e94f
+EMAIL=test@test.com
+```
+
 First, run the development server:
 
 ```bash
