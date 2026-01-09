@@ -32,7 +32,8 @@ export async function signUpUser(previousState: any, formData: FormData) {
     .createHash("sha256")
     .update(password as string)
     .digest("hex");
-  if (hash !== process.env.PASSWORD_HASH! || email !== EMAIL_ID) {
+    console.log("Hash", hash === PASSWORD_HASH);
+  if (hash !== PASSWORD_HASH || email !== EMAIL_ID) {
     return { status: 404, message: "Invalid email or password" };
   }
   const cookieStore = await cookies();
